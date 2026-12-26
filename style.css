@@ -1,0 +1,137 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-image: url(wallpaper1.jpg);
+  background-size: cover;
+}
+.navbar {
+  height: 60px;
+  display: flex;
+}
+#logo {
+  font-size: 22px;
+  margin-top: 15px;
+  color:white;
+}
+.icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 85px;
+
+}
+.icone a {
+
+  text-decoration: none;
+  margin-left: 60px;
+  font-size: 18px;
+  font-weight: bolder;
+  color: white;
+}
+
+.icone :hover {
+  a {
+    color :red;
+  }
+}
+
+#input {
+  height: 30px;
+  border-radius: 10px;
+  border: 1px solid red;
+}
+
+.icone button {
+  background-color: red;
+  color: white;
+  height: 30px;
+  width: 50px;
+}
+
+
+.main-contant {
+  display: flex;
+  margin-top: 100px;
+  margin-left: 50px;
+  line-height: 15px;
+  
+}
+
+#info {
+  display: flex;
+  /* border: 2px solid white; */
+  align-items: center;
+
+}
+
+#color {
+  color: orangered;
+  font-size: 45px;
+}
+h1{
+  color: white;
+}
+#info  p {
+  color : whitesmoke;
+  font-weight:lighter;
+}
+
+
+#info button {
+  height: 35px;
+  width: 100px;
+  border-radius: 5px;
+  background-color: orangered;
+}
+
+
+.user {
+  justify-content: center;
+  display: flex;
+  margin-left: 250px;
+  height: 400px;
+  width:300px;
+  border: 2px solid white;
+  border-radius: 5px;
+}
+
+p {
+  color: orangered;
+  font-size: 20px;
+  font-weight: 500px;
+  margin-top: 10px;
+}
+
+#loginhere{
+  display: flex;
+}
+
+#email {
+  height: 30px;
+  width:250px;
+  border-radius: 5px;
+  border: none;
+}
+
+#password {
+  height: 30px;
+  width:250px;
+  border-radius: 5px;
+  border: none;
+}
+
+.loginhere button {
+  height: 35px;
+  width: 100px;
+  background-color:orangered;
+}
+
+#image {
+  margin-top: 20px;
+  margin-left: 70px;
+}
+
